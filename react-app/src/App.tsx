@@ -4,6 +4,7 @@ import Products from "./features/producsts/Products";
 import { useState } from "react";
 import { useAppSelector } from "./app/hooks";
 import Reviews from "./features/reviews/Reviews";
+import RegisterForm from "../src/RegisterForm";
 
 export default function App() {
   const [openId, setOpenId] = useState<number | null>(null);
@@ -25,6 +26,7 @@ export default function App() {
           onClose={() => setOpenId(null)}
         />
       )}
+      <RegisterForm />
     </main>
   );
 }
